@@ -13,6 +13,7 @@ My research interests include **robot learning**, **cyber-physical systems**, **
 
 ## News
 
+- **[Sep 2026]** Our paper "Exploiting Fine-Tuning Structures to Improve Adversarial Transferability on Downstream SAM" has been accepted to **NeurIPS 2026**!
 - **[Aug 2026]** I wrapped up my summer Research Internship at **[ABB](https://global.abb/)** on Aug 14. Huge thanks to my supervisor **Dr. Jianjun Wang** for his full support and recognition throughout!
 - **[Jun 2026]** I passed my Ph.D. qualifying examination at the University of Notre Dame!
 - **[May 2026]** Our paper "[SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models](https://arxiv.org/abs/2606.00773)" is now available on arXiv! (First author)
